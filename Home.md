@@ -4,3 +4,5 @@ Here we want to document the journey of the Pi-Foos system step by step, with pi
 
 ## Index
 [Beginnings ](https://github.com/dhdanno/pi-foos/wiki/Beginnings)
+
+[Prototyping ](https://github.com/dhdanno/pi-foos/wiki/Prototyping)
